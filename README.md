@@ -1,93 +1,49 @@
-&#x20;\<div align="center">
+### 💫 Hi 👋, I'm RAHUL
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101828,50:312e81,100:6d28d9&text=RAHUL&fontColor=ffffff&fontSize=65&fontAlignY=45&desc=DATA%20SCIENCE%20%7C%20AI%20%26%20ML%20ENTHUSIAST&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:101828,50:312e81,100:6d28d9\&text=RAHUL\&fontColor=ffffff\&fontSize=65\&fontAlignY=45\&desc=DATA%20SCIENCE%20%7C%20AI%20%26%20ML%20ENTHUSIAST\&descAlignY=65\&animation=fadeIn)" width="100%" />
+📧 Email me at *sejurahul46@gmail.com* for collaboration, projects, or anything else 😊
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+I)'m+Rahul+%F0%9F%91%8B;BS+Data+Science+Student;Exploring+Artificial+Intelligence;Building+Projects+with+Python+%26+C%2B%2B" />
+- 🔭 *I'm Open To Work 
+- 🌱 *I'm currently learning:* Backend Development (Node.js / Express)
+- 📫 *How to reach me:* 
+- 😄 *Pronouns:* He/Him
+- ⚡ *Fun fact:* 99 little bugs in the code, take one down, patch it around, 127 little bugs in the code 🐛
 
-\</div>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 
-## 👨‍💻 About Me
 
-```python
-class Rahul:
-    def __init__(self):
-        self.name = "Rahul"
-        self.university = "AIR University Karachi"
-        self.degree = "BS Data Science"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Data Science",
-            "Problem Solving"
-        ]
-        self.current_project = "RescueRoute AI"
-        self.goal = "Build technology that solves real problems"
 
-    def say_hello(self):
-        print("Welcome to my GitHub profile!")
 
-me = Rahul()
-me.say_hello()
-```
 
-\<img align="right" width="35%" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" />
 
-### 🚀 Currently Working On
+## 🌐 Socials:
 
-- Learning Python and Data Science.
-- Exploring Artificial Intelligence and Machine Learning.
-- Improving C++ and problem-solving skills.
-- Developing RescueRoute AI.
-- Building practical projects and learning by doing.
 
-\<br clear="right"/>
-
-## 🤝 Connect With Me
-
-\<p align="center"> \<a href="[https://github.com/sejurahul46-creator](https://github.com/sejurahul46-creator)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a> \<a href="mailto\:sejurahul46\@gmail.com">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a> \</p>
-
-## 🛠️ Tech Stack & Tools
-
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,cpp,c,html,css,mysql,git,github,vscode,linux&theme=dark&perline=5](https://skillicons.dev/icons?i=python,cpp,c,html,css,mysql,git,github,vscode,linux\&theme=dark\&perline=5)" /> \</p>
-
-## 📂 Featured Project
-
-### 🚑 RescueRoute AI
-
-An AI-focused project exploring intelligent rescue routing and emergency response solutions.
-
-**Focus:** Artificial Intelligence · Route Optimization · Problem Solving
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sejurahul46-creator&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sejurahul46-creator\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sejurahul46-creator&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sejurahul46-creator\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="80%" src="[https://streak-stats.demolab.com?user=sejurahul46-creator&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sejurahul46-creator\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
-## 📈 Contribution Activity
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sejurahul46-creator&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sejurahul46-creator\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]() [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sejurahul46@gmail.com) 
 
 ## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=sahilraut191685&theme=gotham&no-frame=false&no-bg=true&margin-w=4)
 
-\<p align="center">
-\<img src="[https://github-profile-trophy.vercel.app/?username=sejurahul46-creator&theme=discord&no-frame=true&no-bg=true&margin-w=5&row=1](https://github-profile-trophy.vercel.app/?username=sejurahul46-creator\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=5\&row=1)" width="100%"/>
-\</p>
+## 🌐 Open Source Contributions
 
----
+Actively contributing to open-source projects through bug fixes, testing, and collaborative development.
 
-\<div align="center">
+### 🏆 Achievements & Open Source Contributions
 
-### 💜 Thanks for visiting my profile!
+- 🥇 **Hacktoberfest 2025 — Super Contributor:** Successfully completed Hacktoberfest challenges and earned the Super Contributor achievement.
+- 🚀 **Multer — Open Source Contributor:** Successfully submitted a Pull Request to [Multer](https://github.com/expressjs/multer), contributing bug fixes and improvements.
+- 🔍 **Code Reviews & Collaboration:** Worked with project maintainers, addressed review feedback, and followed open-source contribution standards.
+- 🧪 **Backend Engineering:** Focused on writing clean, reliable, maintainable, and well-tested backend code.
 
-\<img src="[https://komarev.com/ghpvc/?username=sejurahul46-creator&label=PROFILE%20VIEWS&color=8b5cf6&style=flat-square](https://komarev.com/ghpvc/?username=sejurahul46-creator\&label=PROFILE%20VIEWS\&color=8b5cf6\&style=flat-square)"/>
+### 🛠️ Open Source Focus
 
-*"Learning today, building tomorrow."*
+`Node.js` · `Express.js` · `JavaScript` · `Backend Development` · `Testing` · `Open Source`
 
-\</div>
+
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=sahilraut191685&theme=gotham&hide_border=true&include_all_commits=true&count_private=true)<br/>
+
+[![](https://komarev.com/ghpvc/?username=sahilraut191685&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://streak-stats.demolab.com/?user=sahilraut191685&theme=gotham&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sahilraut191685&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
